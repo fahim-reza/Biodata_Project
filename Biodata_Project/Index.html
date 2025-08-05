@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Matrimonial Registration Form</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="container">
+        <h1>Registration Form</h1>
+
+        <form>
+            <fieldset class="section">
+                <legend>Personal Details</legend>
+
+                <label for="fullName">Full Name:</label>
+                <input type="text" id="fullName" name="fullName" required />
+
+                <label for="age">Age:</label>
+                <input type="number" id="age" name="age" min="18" max="80" required />
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required />
+
+                <label for="phone">Phone Number:</label>
+                <input type="tel" id="phone" name="phone" />
+
+                <label for="address">Address:</label>
+                <textarea id="address" name="address" rows="3"></textarea>
+            </fieldset>
+
+            <fieldset class="section">
+                <legend>Gender</legend>
+                <div class="radio-group">
+                    <input type="radio" id="male" name="gender" value="male" required />
+                    <label for="male">Male</label>
+
+                    <input type="radio" id="female" name="gender" value="female" required />
+                    <label for="female">Female</label>
+                </div>
+            </fieldset>
+
+            <fieldset class="section">
+                <legend>Marital Status</legend>
+                <div class="radio-group">
+                    <input type="radio" id="single" name="maritalStatus" value="single" required />
+                    <label for="single">Single</label>
+
+                    <input type="radio" id="divorced" name="maritalStatus" value="divorced" required />
+                    <label for="divorced">Divorced</label>
+
+                    <input type="radio" id="widowed" name="maritalStatus" value="widowed" required />
+                    <label for="widowed">Widowed</label>
+                </div>
+            </fieldset>
+
+            <fieldset class="section">
+                <legend>Hobbies</legend>
+                <div class="checkbox-group">
+                    <input type="checkbox" id="reading" name="hobbies" value="reading" />
+                    <label for="reading">Reading</label>
+
+                    <input type="checkbox" id="music" name="hobbies" value="music" />
+                    <label for="music">Music</label>
+
+                    <input type="checkbox" id="sports" name="hobbies" value="sports" />
+                    <label for="sports">Sports</label>
+                </div>
+            </fieldset>
+
+            <fieldset class="section">
+                <legend>Photo Upload</legend>
+                <label for="photo">Upload Your Photo:</label>
+                <input type="file" id="photo" name="photo" accept="image/*" />
+            </fieldset>
+
+            <fieldset class="section">
+                <legend>Occupation & Income</legend>
+                <label for="occupation">Occupation:</label>
+                <input type="text" id="occupation" name="occupation" />
+
+                <label for="income">Annual Income:</label>
+                <select id="income" name="income">
+                    <option value="">Select</option>
+                    <option value="low">Below 1 Lakh</option>
+                    <option value="mid">1-2 Lakhs</option>
+                    <option value="high">Above 2 Lakhs</option>
+                </select>
+            </fieldset>
+
+            <fieldset class="section">
+                <legend>Family Details</legend>
+                <label for="fatherName">Father's Name:</label>
+                <input type="text" id="fatherName" name="fatherName" />
+
+                <label for="motherName">Mother's Name:</label>
+                <input type="text" id="motherName" name="motherName" />
+
+                <label for="familyType">Family Type:</label>
+                <select id="familyType" name="familyType">
+                    <option value="">Select</option>
+                    <option value="nuclear">Nuclear</option>
+                    <option value="joint">Joint</option>
+                </select>
+            </fieldset>
+
+            <fieldset class="section">
+                <legend>Partner Preferences</legend>
+                <div class="checkbox-group">
+                    <input type="checkbox" id="educated" name="partnerPref" value="educated" />
+                    <label for="educated">Well Educated</label>
+
+                    <input type="checkbox" id="employed" name="partnerPref" value="employed" />
+                    <label for="employed">Employed</label>
+
+                    <input type="checkbox" id="familyOriented" name="partnerPref" value="family-oriented" />
+                    <label for="familyOriented">Family Oriented</label>
+                </div>
+            </fieldset>
+
+            <fieldset class="section">
+                <legend>Additional Information</legend>
+                <textarea
+                    id="additionalInfo"
+                    name="additionalInfo"
+                    rows="4"
+                    placeholder="Tell us more about yourself and your preferences..."
+                ></textarea>
+            </fieldset>
+
+            <div class="submit-section">
+                <button type="submit" class="submit-btn">Submit</button>
+                <button type="reset" class="reset-btn">Reset</button>
+            </div>
+        </form>
+    </div>
+</body>
+</html>

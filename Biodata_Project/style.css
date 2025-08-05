@@ -1,0 +1,190 @@
+/* Reset and basics */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 16px;
+    scroll-behavior: smooth;
+    background: linear-gradient(135deg, #89f7fe 0%, #66a6ff 100%);
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 30px 20px;
+    line-height: 1.6;
+    color: #333;
+}
+
+/* Container with subtle shadow and rounded corners */
+.container {
+    max-width: 900px;
+    margin: 20px auto;
+    background: #fff;
+    padding: 40px 50px;
+    border-radius: 15px;
+    box-shadow:
+        0 8px 24px rgba(102, 166, 255, 0.25),
+        0 4px 12px rgba(0, 123, 255, 0.15);
+}
+
+/* Heading style */
+h1 {
+    text-align: center;
+    font-weight: 700;
+    font-size: 2.5rem;
+    color: #004aad;
+    margin-bottom: 40px;
+    letter-spacing: 1.2px;
+    text-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    border-bottom: 3px solid #66a6ff;
+    padding-bottom: 15px;
+}
+
+/* Section styling */
+.section {
+    background: #f9fbff;
+    border-radius: 12px;
+    padding: 25px 30px;
+    margin-bottom: 35px;
+    box-shadow: 0 6px 18px rgba(102, 166, 255, 0.1);
+    border: 1px solid #b3d1ff;
+}
+
+.section legend {
+    font-size: 1.6rem;
+    font-weight: 600;
+    color: #0a3c78;
+    margin-bottom: 20px;
+    padding-left: 5px;
+    border-left: 5px solid #66a6ff;
+}
+
+/* Labels */
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #2c3e50;
+}
+
+/* Inputs & textarea & select */
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="number"],
+select,
+textarea {
+    width: 100%;
+    padding: 12px 15px;
+    margin-bottom: 18px;
+    border: 2px solid #cbd6f6;
+    border-radius: 8px;
+    font-size: 1rem;
+    background: #f3f6ff;
+    transition: all 0.3s ease;
+    color: #34495e;
+    box-shadow: inset 2px 2px 6px #d7e1ff,
+                inset -2px -2px 6px #ffffff;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="tel"]:focus,
+input[type="number"]:focus,
+select:focus,
+textarea:focus {
+    border-color: #4a90e2;
+    box-shadow:
+        0 0 8px 2px rgba(74, 144, 226, 0.5),
+        inset 2px 2px 6px #d7e1ff,
+        inset -2px -2px 6px #ffffff;
+    background: #ffffff;
+    outline: none;
+}
+
+/* Radio and Checkbox groups */
+.radio-group,
+.checkbox-group {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+.radio-group input[type="radio"],
+.checkbox-group input[type="checkbox"] {
+    margin-right: 8px;
+    width: 18px;
+    height: 18px;
+    accent-color: #4a90e2;
+    cursor: pointer;
+}
+
+.radio-group label,
+.checkbox-group label {
+    display: flex;
+    align-items: center;
+    font-weight: 500;
+    color: #34495e;
+    cursor: pointer;
+}
+
+/* File input */
+input[type="file"] {
+    padding: 12px 15px;
+    border: 2px dashed #4a90e2;
+    background-color: #eaf3ff;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+input[type="file"]:hover {
+    background-color: #d6e4ff;
+}
+
+/* Submit/reset buttons container */
+.submit-section {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 40px;
+}
+
+/* Buttons styling */
+.submit-btn,
+.reset-btn {
+    padding: 15px;
+    font-size: 1.1rem;
+    font-weight: 700;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 6px 15px rgba(74, 144, 226, 0.3);
+}
+
+.submit-btn {
+    background: linear-gradient(135deg, #4a90e2, #357ABD);
+    color: #fff;
+}
+
+.submit-btn:hover {
+    background: linear-gradient(135deg, #357ABD, #2a5ea8);
+    box-shadow: 0 8px 20px rgba(53, 122, 189, 0.7);
+    transform: translateY(-3px);
+}
+
+.reset-btn {
+    background: linear-gradient(135deg, #b0b7bd, #7a8289);
+    color: #fff;
+}
+
+.reset-btn:hover {
+    background: linear-gradient(135deg, #7a8289, #5a6065);
+    box-shadow: 0 6px 15px rgba(122, 130, 137, 0.7);
+    transform: translateY(-3px);
+}
